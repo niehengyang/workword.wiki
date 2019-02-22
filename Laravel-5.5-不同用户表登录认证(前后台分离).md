@@ -18,12 +18,10 @@ Laravel 的认证是使用 guard 与 provider 配合完成， guard 负责认证
             `'driver' => 'session',`  
             `'provider' => 'users',`  
         `],`  
-
         `'admin' => [`  
             `'driver' => 'session',`  
             `'provider' => 'admins',`  
         `],`  
-
         `'api' => [`  
             `'driver' => 'token',`  
             `'provider' => 'users',`  
@@ -35,7 +33,6 @@ Laravel 的认证是使用 guard 与 provider 配合完成， guard 负责认证
             `'driver' => 'eloquent',`  
             `'model' => App\User::class,`  
         `],`  
-
         `'admins' => [`  
             `'driver' => 'eloquent',`  
             `'model' => App\Admin::class,`  
@@ -55,11 +52,9 @@ Laravel 的认证是使用 guard 与 provider 配合完成， guard 负责认证
 
 `use Illuminate\Notifications\Notifiable;`  
 `use Illuminate\Foundation\Auth\User as Authenticatable;`  
-
 `class Admin extends Authenticatable`  
 `{`  
     `use Notifiable;`  
-  
     `/**`    
      `* The attributes that are mass assignable.`  
      `*`  
@@ -68,7 +63,6 @@ Laravel 的认证是使用 guard 与 provider 配合完成， guard 负责认证
     `protected $fillable = [`  
         `'name', 'password',`  
     `];`  
-
     `/**`  
      `* The attributes that should be hidden for arrays.`  
      `*`  
@@ -264,15 +258,15 @@ Laravel 的认证是使用 guard 与 provider 配合完成， guard 负责认证
     
 因为前台、后台注销都要修改，所以我们需要重写其中的logout方法：  
 
-` public function logout(Request $request)`  
-   `{`  
-      `$this->guard()->logout();`  
+` public function logout(Request $request)  `  
+   `{  `  
+      `$this->guard()->logout();  `  
 
-       `$request->session()->forget($this->guard()->getName());`  
+       `$request->session()->forget($this->guard()->getName());  `  
    
-       `$request->session()->regenerate();`  
+       `$request->session()->regenerate();  `  
   
-        `return redirect('/');`  
-    `}`   
+        `return redirect('/'); `    
+    `}   `  
   
 到这里，就完成了整个不同用户表登录认证的过程。  
