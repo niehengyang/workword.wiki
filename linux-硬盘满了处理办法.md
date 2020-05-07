@@ -16,7 +16,7 @@
 
 ### 三、如何定位最大文件
 
-输入命令：ls –lhS 将文件以从大到小顺序展现
+输入命令：ls –lhs 将文件以从大到小顺序展现
 
 ![](https://img-blog.csdn.net/20170804192128475?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvY2szMjA3/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
