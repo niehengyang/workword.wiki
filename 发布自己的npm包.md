@@ -28,7 +28,7 @@ npm网站注册地址：https://www.npmjs.com/signup
 `npm --force unpublish 包名称`
 
 # 五.可能遇到的问题  
-（1）出现这个错误 no_perms Private mode enable, only admin can publish this module  
+（1）no_perms Private mode enable, only admin can publish this module  
 **错误输出**：  
 `npm ERR! publish Failed PUT 403`  
 `npm ERR! code E403`  
@@ -46,4 +46,10 @@ npm网站注册地址：https://www.npmjs.com/signup
 **出现原因**：  所要publish的包的name和npmjs网上已经发布的包的名字重复，所以收你没有权限发布这个名字的包。（简单解释就是你想要的名字被别人抢先注册了）  
 **解决方法**：  找到package.json文件，把name的值换掉。如果还出现上述错误就是还是重名的，继续换！
 
-
+（3） You should bug the author to publish it (or use the name yourself!)  
+**错误输出**：   
+`npm ERR! 404`  
+`npm ERR! 404 Note that you can also install from a`  
+`npm ERR! 404 tarball, folder, http url, or git url.`  
+**出现原因**：未登录到npm  
+**解决方法**：`npm login`
