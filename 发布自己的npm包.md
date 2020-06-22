@@ -27,7 +27,9 @@ npm网站注册地址：https://www.npmjs.com/signup
 删除要用force强制删除。超过24小时就不能删除了。自己把握好时间。  
 `npm --force unpublish 包名称`
 
-# 五.可能遇到的问题  
+# 五.包升级
+更改包下的package.js中版本号然后重新发布就可以了。  
+# 六.可能遇到的问题  
 （1）no_perms Private mode enable, only admin can publish this module  
 **错误输出**：  
 `npm ERR! publish Failed PUT 403`  
